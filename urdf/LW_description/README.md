@@ -1,33 +1,42 @@
-# LW 机器人 URDF · 2026-12-12
+# LW 轮足机器人 · 脚掌 2.0
 
-[LW.urdf](LW.urdf) 基于 [robot_lab 的原模型（0f172c9）](https://github.com/bhwxzx/robot_lab/blob/0f172c9b5d433cdfd0187b44f615b597068afd16/source/robot_lab/data/Robots/LW/LW_description/LW.urdf)，只更新了 `base_link` 的 `inertial`。10 个关节及其余连杆未改动。[meshes](meshes/) 下的 11 个 STL 与原模型逐字节一致，复制模型时请保留相对路径。
+[LW.urdf](LW.urdf) 使用 SOLIDWORKS 总装的关节零位和重新核算的质量属性。与[上一版模型](https://github.com/bhwxzx/LW_datasets/tree/f79fff167c969f1a06671c9b45c0477ac6d125b7/urdf/LW_description)相比，整机质量从 27.109386 kg 增至 **27.130808 kg**。
 
-## 机身质量属性
+11 个 STL 中仅更新了 [left_foot.stl](meshes/left_foot.stl) 和 [right_foot.stl](meshes/right_foot.stl)。机身、左右髋部、大腿、小腿和车轮的 9 个 STL 与上一版逐字节一致。视觉和碰撞模型共用这些网格，使用时请保留相对路径 `meshes/*.stl`。
 
-电源套座在 SOLIDWORKS 中的指定质量为 **0.72565 kg**。表中质心坐标相对 `base_link` 原点，惯量取自机身质心，坐标轴与 `base_link` 平行，`rpy="0 0 0"`。
+## 零位和训练姿态
 
-| 参数 | 原模型 | 本版 |
-| --- | ---: | ---: |
-| 机身质量 (kg) | 10.80229497 | 11.18048198 |
-| 质心 x (m) | 0.08622748 | 0.08814653 |
-| 质心 y (m) | -0.00009382 | 0.00000832 |
-| 质心 z (m) | -0.03217461 | -0.03217074 |
-| ixx (kg·m²) | 0.11709101 | 0.11990801 |
-| ixy (kg·m²) | -0.00048950 | -0.00044241 |
-| ixz (kg·m²) | -0.00942922 | -0.00922882 |
-| iyy (kg·m²) | 0.12021585 | 0.12368026 |
-| iyz (kg·m²) | 0.00018346 | 0.00011000 |
-| izz (kg·m²) | 0.11536991 | 0.11909712 |
-| 整机质量 (kg) | 26.73119854 | 27.10938555 |
+总装的 `默认` 配置用于导出，10 个关节角均为 0。另两种配置采用 [robot_lab 的 LW 初始关节角](https://github.com/bhwxzx/robot_lab/blob/7d219e969221480b9df08e46558e74909cac0e97/source/robot_lab/robot_lab/assets/LW.py#L50-L62)。每格依次列出**右、左**两个关节角，单位为 rad。
 
-## 取值与复核
+| 总装配置 | hip | thigh | shank | foot | wheel |
+| --- | --- | --- | --- | --- | --- |
+| 默认 | 0, 0 | 0, 0 | 0, 0 | 0, 0 | 0, 0 |
+| 双足形态 | 0, 0 | −0.4363, +0.4363 | −2.234, +2.234 | −0.4712, +0.4712 | 0, 0 |
+| 轮式形态 | 0, 0 | +0.733, −0.733 | −0.1745, +0.1745 | 0, 0 | 0, 0 |
 
-1. 在 SOLIDWORKS 2024 SP5.0 中完整加载双足形态总装。[SW2URDF 1.6.1](https://github.com/ros/solidworks_urdf_exporter/tree/1.6.1) 读取的 `base_link` 配置包含 124 个组件，和机身装配体的启用组件一致。坐标轴与总装平行，原点在总装坐标系中为 `(-0.043, 0, 0.0157)` m。
-2. 插件按实体计算得到套座 0.71182305 kg、机身 7.07308315 kg，未完整反映套座、电源和电机等零件的质量覆盖。本版用 [IMassProperty2](https://help.solidworks.com/2024/English/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMassProperty2_members.html) 在 `base_link` 系下对上述组件做高精度计算。将本次 API 输出的三个惯性积取反后，惯量矩阵的特征值与 SOLIDWORKS 主惯量一致。
-3. 对其余 123 个组件和套座分别计算质量属性，用平行轴定理合成，结果与完整机身一致。总装质量为 27.109385537 kg，与表中按 8 位小数写入后各连杆的质量之和相差约 1.3 × 10⁻⁸ kg。
+保留了原模型的连杆名、关节名、父子关系、关节类型、轴向和限位。按零位模型复测，两侧轮轴相对小腿坐标系的 x 和 z 分量均为 −0.183847763109 m。各关节的固定旋转均为零。[仿真初始高度](https://github.com/bhwxzx/robot_lab/blob/7d219e969221480b9df08e46558e74909cac0e97/source/robot_lab/robot_lab/assets/LW.py#L189-L193)由训练环境设置，总装的机身基准保持不变。
 
-## 加载提示
+## 质量属性
 
-- `yourdfpy` 已直接加载并验证 11 个连杆、10 个关节及全部视觉和碰撞网格。
-- 原始 `base_link.stl` 有 627,740 个三角面，超过本次测试的 MuJoCo 4.1.0 STL 读取器的 200,000 面上限。测试时将同一网格的顶点和三角面直接传给 `MjSpec`，以浮动基座运行了 20 步。仓库保留原始网格。
-- [robot_lab 的 LW 配置](https://github.com/bhwxzx/robot_lab/blob/0f172c9b5d433cdfd0187b44f615b597068afd16/source/robot_lab/robot_lab/assets/LW.py) 加载的是 `LW.usd`。要在该配置中使用新惯量，需从本版 URDF 重新生成 USD 并更新所加载的资产。
+单只脚掌本体的实测质量是 **373.4 g**。同一足部连杆还包含固定件、压板、轴承及螺栓共 12 件，合计 82.915481 g。URDF 中每个足部连杆的质量为 **456.315481 g**。机身保留了电源套座的指定质量 0.72565 kg。
+
+| 对象 | 质量 (kg) | 质心 x (m) | 质心 y (m) | 质心 z (m) |
+| --- | ---: | ---: | ---: | ---: |
+| `base_link` | 11.180481985 | 0.088158777 | 0.000008320 | −0.032176303 |
+| `right_foot_link` | 0.456315481 | ≈ 0 | 0.000391143 | 0.049353651 |
+| `left_foot_link` | 0.456315481 | ≈ 0 | −0.000391143 | 0.049353651 |
+| 零位整机 | 27.130808086 | −0.039944985 | 0.000003355 | −0.196844288 |
+
+连杆质心相对各连杆原点，整机质心相对 `base_link` 原点。各惯量张量取自相应质心，轴向与连杆坐标系一致，单位为 kg·m²。
+
+## 导出与复核
+
+- 在 SOLIDWORKS 2024 SP5.0 中解析总装，按 SW2URDF 的连杆分组和坐标系导出左右脚掌网格。质量核算覆盖全部 11 个分组的 646 个组件，每个组件只归属一个连杆。
+- 用 SOLIDWORKS 的 `IMassProperty2` 逐组高精度计算质量、质心和惯量，保留零件的指定质量。将 API 返回的三个惯性积转为 URDF 张量的非对角项后，核对了主惯量。用平行轴定理将 11 个连杆合成到零位整机，结果与总装质量属性一致。
+- `yourdfpy` 已加载 11 个连杆、10 个关节及全部视觉和碰撞网格。分别代入三组关节角，检查了连杆位置、脚掌及轮毂方向。双足形态下左右脚底等高，轮式形态下左右轮最低。
+
+## 仿真注意事项
+
+- [robot_lab 的 LW 配置](https://github.com/bhwxzx/robot_lab/blob/7d219e969221480b9df08e46558e74909cac0e97/source/robot_lab/robot_lab/assets/LW.py#L44-L47)加载 `usd/LW.usda`。仅更新本目录不会改变训练使用的资产。若要在训练中使用本版模型，需要重新生成并部署对应的 USD。
+- 沿用的 `base_link.stl` 有 627,740 个三角面，超过 MuJoCo 4.1.0 的 STL 读取上限 200,000。测试时将原网格的顶点和三角面直接传给 `MjSpec`，仓库中的 STL 保留原始精度。
+- 按训练工程的 `LW_FILTERED_BODY_PAIRS` 排除机身与左右大腿的两对碰撞后，三种姿态均通过 20 步浮动基座测试。该测试未包含地面、控制器和行走任务。
