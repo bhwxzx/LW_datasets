@@ -1,0 +1,61 @@
+{
+  "joints": [
+    "left_thigh_joint",
+    "right_thigh_joint"
+  ],
+  "sampling": "Equal weight per exported 50 Hz frame per joint. Cruise excludes the stand clip.",
+  "units": "N m",
+  "definition": "Inverse dynamics estimate from 200 Hz states with mode-separated differences and point forces, sampled at the AMP indices.",
+  "complete": {
+    "clips": 153,
+    "frames": 109353,
+    "mean_abs": [
+      11.878727328031726,
+      11.836287570526913
+    ],
+    "both_mean_abs": 11.857507449279483,
+    "signed_mean": [
+      9.418534397214161,
+      -9.347863088123672
+    ],
+    "rms": [
+      15.161851771099787,
+      15.17892577376216
+    ],
+    "both_rms": 15.170391174491519,
+    "max_abs": [
+      111.75321270103356,
+      115.11333251458001
+    ],
+    "p95_abs": [
+      29.495652176250335,
+      29.556097757004068
+    ]
+  },
+  "cruise": {
+    "clips": 152,
+    "frames": 41280,
+    "mean_abs": [
+      13.079554636169723,
+      12.979211266669529
+    ],
+    "both_mean_abs": 13.029382951419615,
+    "signed_mean": [
+      9.640016215640818,
+      -9.50713690204061
+    ],
+    "rms": [
+      17.172255228086357,
+      17.090295186345095
+    ],
+    "both_rms": 17.13132422165536,
+    "max_abs": [
+      110.92731890278463,
+      115.11333251458001
+    ],
+    "p95_abs": [
+      32.9007072080589,
+      32.863451397016576
+    ]
+  }
+}

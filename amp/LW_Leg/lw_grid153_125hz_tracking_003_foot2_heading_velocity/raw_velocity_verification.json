@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "source_urdf_sha256": "dad53bff79d60266bf64b5fee9982cd6cfa79010178838fc0b99ac6bfca69634",
+  "pinocchio_version": "3.8.0",
+  "frames_checked": 109353,
+  "dense_rollout_sha256_verified": 153,
+  "method": "Rotate 28D clip linear/angular velocities about Z and compare to Pinocchio base_link LOCAL_WORLD_ALIGNED twists.",
+  "vertical_components_bitwise_equal_to_playback": true,
+  "tolerance": 1e-10,
+  "max_linear_world_component_error_m_s": 8.881784197001252e-16,
+  "max_angular_world_component_error_rad_s": 1.7763568394002505e-15,
+  "max_source_timestamp_error_s": 3.552713678800501e-15
+}

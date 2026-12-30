@@ -1,0 +1,286 @@
+{
+  "passed": true,
+  "release": "lw_grid153_125hz_tracking_003_foot2_heading_velocity",
+  "parent_release": "lw_grid153_125hz_tracking_002_heading_velocity",
+  "paired_rsi_release": "lw_grid153_125hz_tracking_003_foot2_heading_velocity_rsi_v1",
+  "source_dataset_commit": "68a24f2fa9654d20f0262e67543f08f69eb4c213",
+  "source_urdf_sha256": "b1b4b45a5825c2732410ced7e5a284075c97ef867fcd40f0edd41ff7b754d09c",
+  "solver_urdf_sha256": "dad53bff79d60266bf64b5fee9982cd6cfa79010178838fc0b99ac6bfca69634",
+  "model_mass_kg": 27.130808086465,
+  "commands": 153,
+  "new_ocs2_rollouts": 153,
+  "changed_amp_files": 153,
+  "unchanged_raw_rollouts": 0,
+  "retuned_commands": 43,
+  "moving_episodes": 152,
+  "standing_clips": 1,
+  "expert_frames": 109353,
+  "expert_frame_dimension": 28,
+  "raw_rows": 437753,
+  "raw_solver_hz": 200,
+  "export_hz": 50,
+  "moving_stride_frequency_hz": 1.25,
+  "identical_commands_phase_boundaries_weights_and_height_targets": true,
+  "base_velocity_frame": "heading",
+  "base_velocity_point": "base_link",
+  "amp_tracking": {
+    "table": "amp_tracking_by_command.csv",
+    "source": "motion_amp_expert/motion_*.txt",
+    "source_field": "Frames",
+    "frame_columns": {
+      "vx": 0,
+      "vy": 1,
+      "wz": 5
+    },
+    "cruise_interval": "[CruiseStart, BrakeStart)",
+    "window_frames": 10,
+    "window_stride_frames": 1,
+    "window_percentiles": "linear quantiles of within-phase window means",
+    "commands": 153,
+    "cruise_commands": 152,
+    "stand_commands": 1,
+    "cruise_frames": 41280,
+    "cruise_windows": 39912,
+    "stand_frames": 41,
+    "stand_windows": 32,
+    "strict_frame_tracking": {
+      "commands_measured": 153,
+      "comparison": "absolute error < threshold",
+      "vx": {
+        "threshold_mps": 0.01,
+        "commands_at_or_above_threshold": 0,
+        "max_abs_error_mps": 0.009754874321774798,
+        "command_at_max": [
+          0.4,
+          0.0,
+          -0.25
+        ]
+      },
+      "wz": {
+        "threshold_rad_s": 0.01,
+        "commands_at_or_above_threshold": 0,
+        "max_abs_error_rad_s": 0.009925917324534683,
+        "command_at_max": [
+          0.5,
+          0.0,
+          -0.35
+        ]
+      },
+      "commands_failing_either_axis": 0,
+      "passed": true
+    },
+    "cruise_frame_mean": {
+      "commands_measured": 152,
+      "vx": {
+        "abs_error_threshold_mps": 0.01,
+        "commands_above_threshold": 0,
+        "max_abs_error_mps": 0.009754874321774798,
+        "command_at_max": [
+          0.4,
+          0.0,
+          -0.25
+        ]
+      },
+      "wz": {
+        "abs_error_threshold_rad_s": 0.01,
+        "commands_above_threshold": 0,
+        "max_abs_error_rad_s": 0.009925917324534683,
+        "command_at_max": [
+          0.5,
+          0.0,
+          -0.35
+        ]
+      },
+      "commands_above_either_threshold": 0,
+      "all_measured_commands_within_thresholds": true
+    },
+    "cruise_window10_mean": {
+      "commands_measured": 152,
+      "vx": {
+        "abs_error_threshold_mps": 0.01,
+        "commands_above_threshold": 8,
+        "max_abs_error_mps": 0.012336380995944363,
+        "command_at_max": [
+          -0.8,
+          0.0,
+          0.1
+        ]
+      },
+      "wz": {
+        "abs_error_threshold_rad_s": 0.01,
+        "commands_above_threshold": 0,
+        "max_abs_error_rad_s": 0.009960402843523564,
+        "command_at_max": [
+          0.5,
+          0.0,
+          -0.35
+        ]
+      },
+      "commands_above_either_threshold": 8,
+      "all_measured_commands_within_thresholds": false
+    },
+    "table_sha256": "b7c14a6fd230154102d79ad3721af4e4541ca369ef5d8443998d41e85bdbbc2b"
+  },
+  "hip_pitch_torque": {
+    "joints": [
+      "left_thigh_joint",
+      "right_thigh_joint"
+    ],
+    "sampling": "Equal weight per exported 50 Hz frame per joint. Cruise excludes the stand clip.",
+    "units": "N m",
+    "definition": "Inverse dynamics estimate from 200 Hz states with mode-separated differences and point forces, sampled at the AMP indices.",
+    "complete": {
+      "clips": 153,
+      "frames": 109353,
+      "mean_abs": [
+        11.878727328031726,
+        11.836287570526913
+      ],
+      "both_mean_abs": 11.857507449279483,
+      "signed_mean": [
+        9.418534397214161,
+        -9.347863088123672
+      ],
+      "rms": [
+        15.161851771099787,
+        15.17892577376216
+      ],
+      "both_rms": 15.170391174491519,
+      "max_abs": [
+        111.75321270103356,
+        115.11333251458001
+      ],
+      "p95_abs": [
+        29.495652176250335,
+        29.556097757004068
+      ]
+    },
+    "cruise": {
+      "clips": 152,
+      "frames": 41280,
+      "mean_abs": [
+        13.079554636169723,
+        12.979211266669529
+      ],
+      "both_mean_abs": 13.029382951419615,
+      "signed_mean": [
+        9.640016215640818,
+        -9.50713690204061
+      ],
+      "rms": [
+        17.172255228086357,
+        17.090295186345095
+      ],
+      "both_rms": 17.13132422165536,
+      "max_abs": [
+        110.92731890278463,
+        115.11333251458001
+      ],
+      "p95_abs": [
+        32.9007072080589,
+        32.863451397016576
+      ]
+    }
+  },
+  "joint_order": [
+    "right_hip_joint",
+    "left_hip_joint",
+    "right_thigh_joint",
+    "left_thigh_joint",
+    "right_shank_joint",
+    "left_shank_joint",
+    "right_foot_joint",
+    "left_foot_joint"
+  ],
+  "joint_speed_peaks_rad_s": [
+    13.12324771528321,
+    10.5769835783871,
+    19.04342728113273,
+    19.45970718751166,
+    13.013703573082,
+    12.94579546619114,
+    9.894088728411509,
+    9.865190383204311
+  ],
+  "inverse_dynamics_torque_peaks_nm": [
+    117.44270427316418,
+    116.01141287892786,
+    115.2544186636477,
+    117.48476379014474,
+    118.4866292764587,
+    119.43232944297628,
+    20.257673246386666,
+    21.41539109592502
+  ],
+  "max_checked_segment_contact_slip_rms_mps": 0.029991738559301765,
+  "minimum_joint_limit_margin_rad": 0.5389621812227221,
+  "height_verification": {
+    "speeds": 153,
+    "urdf_sha256": "dad53bff79d60266bf64b5fee9982cd6cfa79010178838fc0b99ac6bfca69634",
+    "scene_sha256": "9e098620f348e37aa73256b5f9a2b5805884f1fe744849011df2cb06d748d34a",
+    "mujoco": "3.7.0",
+    "method": "MuJoCo FK on 200 Hz states and 5 ms interpolation of 50 Hz playback with linear positions and quaternion Slerp. Swing height is the peak of the lower of the two sole points.",
+    "dense": {
+      "frames": 437753,
+      "steps": 4546,
+      "stride_intervals": 4242,
+      "width_mean_m": 0.41884166569517733,
+      "min_stride_s": 0.7999999999999989,
+      "max_stride_s": 0.8000000000000016,
+      "min_cruise_peak_m": 0.09967807899435957,
+      "max_cruise_peak_m": 0.09990011299082648,
+      "min_transition_peak_m": 0.056273280106178034,
+      "max_base_target_error_m": 0.019863088102567872,
+      "width_min_m": 0.3804437800425241,
+      "passed": true
+    },
+    "replay": {
+      "frames": 436953,
+      "steps": 4546,
+      "stride_intervals": 4242,
+      "width_mean_m": 0.41881022986821803,
+      "min_stride_s": 0.7999999999999989,
+      "max_stride_s": 0.8000000000000016,
+      "min_cruise_peak_m": 0.09882339563165983,
+      "max_cruise_peak_m": 0.09990011299082649,
+      "min_transition_peak_m": 0.05558286882491703,
+      "max_base_target_error_m": 0.019133487996716658,
+      "width_min_m": 0.38044378004252416,
+      "passed": true
+    },
+    "passed": true
+  },
+  "raw_velocity_verification": {
+    "passed": true,
+    "source_urdf_sha256": "dad53bff79d60266bf64b5fee9982cd6cfa79010178838fc0b99ac6bfca69634",
+    "pinocchio_version": "3.8.0",
+    "frames_checked": 109353,
+    "dense_rollout_sha256_verified": 153,
+    "method": "Rotate 28D clip linear/angular velocities about Z and compare to Pinocchio base_link LOCAL_WORLD_ALIGNED twists.",
+    "vertical_components_bitwise_equal_to_playback": true,
+    "tolerance": 1e-10,
+    "max_linear_world_component_error_m_s": 8.881784197001252e-16,
+    "max_angular_world_component_error_rad_s": 1.7763568394002505e-15,
+    "max_source_timestamp_error_s": 3.552713678800501e-15
+  },
+  "held_force_impulse_verification": {
+    "rollouts": 43,
+    "max_error_Ns": 2.659114214117493e-07
+  },
+  "mujoco": {
+    "version": "3.7.0",
+    "clips": 153,
+    "frames": 109353,
+    "method": "forward kinematics only",
+    "integration_steps": 0,
+    "maxima": {
+      "max_base_linear_velocity_error_m_s": 6.38378239159465e-16,
+      "max_base_angular_velocity_error_rad_s": 1.7763568394002505e-15,
+      "max_joint_position_error_rad": 0.0,
+      "max_joint_velocity_error_rad_s": 0.0,
+      "max_foot_position_error_m": 1.8457457784393227e-15
+    }
+  },
+  "independent_of_pd_tracking": true,
+  "pd_tracking": false
+}

@@ -1,0 +1,223 @@
+{
+  "method": "5 ms contact and gravity impulse vs total linear momentum change for all solves with zero-order hold on forces.",
+  "checked_rollouts": 43,
+  "rollouts": {
+    "vx-0.8_wz-0.35": {
+      "samples": 3360,
+      "max_linear_impulse_error_Ns": 2.431596887024597e-07,
+      "rms_linear_impulse_error_Ns": 8.835168953212105e-08
+    },
+    "vx-0.8_wz-0.25": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.3588818845120695e-07,
+      "rms_linear_impulse_error_Ns": 8.58271220241578e-08
+    },
+    "vx-0.8_wz-0.15": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.3211930715342897e-07,
+      "rms_linear_impulse_error_Ns": 8.55841989738696e-08
+    },
+    "vx-0.8_wz-0.1": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.533009713009549e-07,
+      "rms_linear_impulse_error_Ns": 8.553813796287418e-08
+    },
+    "vx-0.8_wz0": {
+      "samples": 2400,
+      "max_linear_impulse_error_Ns": 2.386663204788544e-07,
+      "rms_linear_impulse_error_Ns": 8.250265101838183e-08
+    },
+    "vx-0.8_wz0.1": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.541033780802607e-07,
+      "rms_linear_impulse_error_Ns": 8.627941587894462e-08
+    },
+    "vx-0.8_wz0.15": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.659114214117493e-07,
+      "rms_linear_impulse_error_Ns": 8.593317438009262e-08
+    },
+    "vx-0.8_wz0.25": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.3290533218199098e-07,
+      "rms_linear_impulse_error_Ns": 8.656769492634938e-08
+    },
+    "vx-0.8_wz0.35": {
+      "samples": 3360,
+      "max_linear_impulse_error_Ns": 2.45027155360685e-07,
+      "rms_linear_impulse_error_Ns": 8.934586144576815e-08
+    },
+    "vx-0.7_wz-0.35": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.577626656167376e-07,
+      "rms_linear_impulse_error_Ns": 8.421936344317064e-08
+    },
+    "vx-0.7_wz-0.25": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.5381113952218e-07,
+      "rms_linear_impulse_error_Ns": 8.357263105336422e-08
+    },
+    "vx-0.7_wz0.25": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.620672415584978e-07,
+      "rms_linear_impulse_error_Ns": 8.430173045428194e-08
+    },
+    "vx-0.7_wz0.35": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.590539626129219e-07,
+      "rms_linear_impulse_error_Ns": 8.455397471405999e-08
+    },
+    "vx-0.6_wz-0.35": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.5903402439642274e-07,
+      "rms_linear_impulse_error_Ns": 8.246026062988958e-08
+    },
+    "vx-0.6_wz-0.25": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.2367289795648497e-07,
+      "rms_linear_impulse_error_Ns": 8.147199163991293e-08
+    },
+    "vx-0.6_wz0.15": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.182429422478584e-07,
+      "rms_linear_impulse_error_Ns": 8.149311815713379e-08
+    },
+    "vx-0.6_wz0.25": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.2457353551780248e-07,
+      "rms_linear_impulse_error_Ns": 8.152367906228777e-08
+    },
+    "vx-0.6_wz0.35": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.54478857763763e-07,
+      "rms_linear_impulse_error_Ns": 8.252515015336085e-08
+    },
+    "vx-0.5_wz-0.35": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.4334996050475914e-07,
+      "rms_linear_impulse_error_Ns": 8.19233152518482e-08
+    },
+    "vx-0.5_wz-0.25": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.300932671650869e-07,
+      "rms_linear_impulse_error_Ns": 8.183375553345057e-08
+    },
+    "vx-0.5_wz0.25": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.2621187226704442e-07,
+      "rms_linear_impulse_error_Ns": 8.204217701050848e-08
+    },
+    "vx-0.5_wz0.35": {
+      "samples": 3040,
+      "max_linear_impulse_error_Ns": 2.530854702712281e-07,
+      "rms_linear_impulse_error_Ns": 8.392840917877055e-08
+    },
+    "vx0.6_wz-0.35": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.6427038989945858e-07,
+      "rms_linear_impulse_error_Ns": 8.734561923261143e-08
+    },
+    "vx0.6_wz-0.25": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.6349369877810184e-07,
+      "rms_linear_impulse_error_Ns": 8.759125552571892e-08
+    },
+    "vx0.6_wz0.25": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.798987059933352e-07,
+      "rms_linear_impulse_error_Ns": 8.717093207323081e-08
+    },
+    "vx0.6_wz0.35": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.643402605901667e-07,
+      "rms_linear_impulse_error_Ns": 8.727159951358424e-08
+    },
+    "vx0.7_wz-0.35": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.7575754072167769e-07,
+      "rms_linear_impulse_error_Ns": 8.75323027337756e-08
+    },
+    "vx0.7_wz-0.25": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.6914475876377108e-07,
+      "rms_linear_impulse_error_Ns": 8.805667098697282e-08
+    },
+    "vx0.7_wz-0.15": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.6627678401471062e-07,
+      "rms_linear_impulse_error_Ns": 8.731144621115748e-08
+    },
+    "vx0.7_wz-0.1": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.6574518067587893e-07,
+      "rms_linear_impulse_error_Ns": 8.736162550697418e-08
+    },
+    "vx0.7_wz0.1": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.7053332624378754e-07,
+      "rms_linear_impulse_error_Ns": 8.715544564201986e-08
+    },
+    "vx0.7_wz0.15": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.7102306274038527e-07,
+      "rms_linear_impulse_error_Ns": 8.703859359761679e-08
+    },
+    "vx0.7_wz0.25": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.672381614714017e-07,
+      "rms_linear_impulse_error_Ns": 8.784576872687779e-08
+    },
+    "vx0.7_wz0.35": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.5902234258810999e-07,
+      "rms_linear_impulse_error_Ns": 8.723091599709442e-08
+    },
+    "vx0.8_wz-0.35": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.9608760994602057e-07,
+      "rms_linear_impulse_error_Ns": 8.832698461319786e-08
+    },
+    "vx0.8_wz-0.25": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.6381591825457137e-07,
+      "rms_linear_impulse_error_Ns": 8.793577573744533e-08
+    },
+    "vx0.8_wz-0.15": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.6375206348890277e-07,
+      "rms_linear_impulse_error_Ns": 8.763595952849492e-08
+    },
+    "vx0.8_wz-0.1": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.5803977923128618e-07,
+      "rms_linear_impulse_error_Ns": 8.777103514416758e-08
+    },
+    "vx0.8_wz0": {
+      "samples": 2240,
+      "max_linear_impulse_error_Ns": 1.8360408749695712e-07,
+      "rms_linear_impulse_error_Ns": 8.578588332726187e-08
+    },
+    "vx0.8_wz0.1": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.6132842740803071e-07,
+      "rms_linear_impulse_error_Ns": 8.75464879644469e-08
+    },
+    "vx0.8_wz0.15": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.6317554171089634e-07,
+      "rms_linear_impulse_error_Ns": 8.758641857161335e-08
+    },
+    "vx0.8_wz0.25": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 1.6774629818837033e-07,
+      "rms_linear_impulse_error_Ns": 8.796223761710424e-08
+    },
+    "vx0.8_wz0.35": {
+      "samples": 2880,
+      "max_linear_impulse_error_Ns": 2.3811302273311057e-07,
+      "rms_linear_impulse_error_Ns": 8.846913902604058e-08
+    }
+  },
+  "max_error_Ns": 2.659114214117493e-07,
+  "passed": true
+}
