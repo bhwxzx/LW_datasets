@@ -1,0 +1,21 @@
+{
+  "release": "lw_grid153_125hz_tracking_004_smooth",
+  "paired_rsi_release": "lw_grid153_125hz_tracking_004_smooth_rsi_v1",
+  "full_generation_sha256sums": "fc8f2baece67970670933b1fd07e00e56f201f18ffed9fddf2b4693c0ccaa517",
+  "full_rsi_sha256sums": "249898f1ed27ccbb43ec710361bddbd64358c3dbdad824ef3dfb316f0fd7177c",
+  "full_generation_report_sha256": "28899e3080dd399567bafadea0a408208ab8e93ae1c5670c8ca0a5dd5f2ba676",
+  "parent_dataset_commit": "da7a13bfed5e27ce786276dfa72cfce653712971",
+  "solver_urdf_sha256": "dad53bff79d60266bf64b5fee9982cd6cfa79010178838fc0b99ac6bfca69634",
+  "expert_files": 153,
+  "changed_expert_files": 152,
+  "frames": 109353,
+  "sample_hz": 50,
+  "raw_hz": 200,
+  "step": 4,
+  "source_counts": {
+    "new_solve": 134,
+    "preserved_003": 1,
+    "selected_004_pilot": 18
+  },
+  "scope": "Training release. Raw solver logs, binaries and playback clips are retained at the generation site."
+}

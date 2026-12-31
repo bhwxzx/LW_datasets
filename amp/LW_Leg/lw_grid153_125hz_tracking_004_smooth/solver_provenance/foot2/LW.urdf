@@ -1,0 +1,386 @@
+<?xml version="1.0"?>
+<robot name="LW">
+  <link name="base_link">
+    <inertial>
+      <origin
+        xyz="0.088158776745 0.000008319591 -0.032176303116"
+        rpy="0 0 0" />
+      <mass
+        value="11.180481984980" />
+      <inertia
+        ixx="0.119903763587"
+        ixy="-0.000442430486"
+        ixz="-0.009229735056"
+        iyy="0.123692537277"
+        iyz="0.000110007444"
+        izz="0.119113638142" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/base_link.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/base_link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hip_link">
+    <inertial>
+      <origin
+        xyz="0.013404135305 0.001839621224 0.000799475505"
+        rpy="0 0 0" />
+      <mass
+        value="1.728185629819" />
+      <inertia
+        ixx="0.001653910678"
+        ixy="0.000274861752"
+        ixz="0.000032006871"
+        iyy="0.003190203630"
+        iyz="0.000006216402"
+        izz="0.002860980044" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/right_hip.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/right_hip.stl"/>
+      </geometry>
+      <!-- <origin xyz="0 0 0" rpy="1.57 0 0"/>
+        <geometry>
+            <cylinder length="0.05" radius="0.05"/>
+        </geometry> -->
+    </collision>
+  </link>
+  <link name="right_thigh_link">
+    <inertial>
+      <origin
+        xyz="0.001749030658 0.016432905840 -0.193839091257"
+        rpy="0 0 0" />
+      <mass
+        value="2.168884522533" />
+      <inertia
+        ixx="0.025761803391"
+        ixy="0.000019083409"
+        ixz="0.000264825818"
+        iyy="0.026818362063"
+        iyz="0.000925315811"
+        izz="0.002372674575" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/right_thigh.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/right_thigh.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_shank_link">
+    <inertial>
+      <origin
+        xyz="-0.089751495700 -0.016440266402 -0.011041050774"
+        rpy="0 0 0" />
+      <mass
+        value="2.400884567156" />
+      <inertia
+        ixx="0.091334507019"
+        ixy="-0.001597769237"
+        ixz="-0.035627134475"
+        iyy="0.110400006382"
+        iyz="-0.002060823972"
+        izz="0.020598657258" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/right_shank.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/right_shank.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_wheel_link">
+    <inertial>
+      <origin
+        xyz="-0.000000000028 -0.004360568345 -0.000000000072"
+        rpy="0 0 0" />
+      <mass
+        value="1.220899546262" />
+      <inertia
+        ixx="0.004075571520"
+        ixy="0.0"
+        ixz="0.000000000001"
+        iyy="0.007732655813"
+        iyz="-0.000000000003"
+        izz="0.004075571511" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/right_wheel.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/right_wheel.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_foot_link">
+    <inertial>
+      <origin
+        xyz="0.000000000581 0.000391143155 0.049353651326"
+        rpy="0 0 0" />
+      <mass
+        value="0.456315480858"/>
+      <inertia
+        ixx="0.000462372820"
+        ixy="0.000000000080"
+        ixz="-0.000000000038"
+        iyy="0.001071994966"
+        iyz="0.000010681655"
+        izz="0.001325988642" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/right_foot.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/right_foot.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hip_link">
+    <inertial>
+      <origin
+        xyz="0.009005133549 -0.001839621224 0.000799474278"
+        rpy="0 0 0" />
+      <mass
+        value="1.728185629819" />
+      <inertia
+        ixx="0.001653910682"
+        ixy="-0.000233253387"
+        ixz="-0.000001045301"
+        iyy="0.003360565430"
+        iyz="-0.000006216367"
+        izz="0.003031341841" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/left_hip.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/left_hip.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_thigh_link">
+    <inertial>
+      <origin
+        xyz="-0.001756142266 -0.016432985694 -0.193840288124"
+        rpy="0 0 0" />
+      <mass
+        value="2.168871130761"/>
+      <inertia
+        ixx="0.025761297889"
+        ixy="0.000019433292"
+        ixz="-0.000265118557"
+        iyy="0.026817771325"
+        iyz="-0.000925282239"
+        izz="0.002372584751" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/left_thigh.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/left_thigh.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_shank_link">
+    <inertial>
+      <origin
+        xyz="-0.089771882115 0.016440267239 -0.011020671944"
+        rpy="0 0 0" />
+      <mass
+        value="2.400884567157" />
+      <inertia
+        ixx="0.091317345357"
+        ixy="0.001596730294"
+        ixz="-0.035630962884"
+        iyy="0.110392293779"
+        iyz="0.002061861821"
+        izz="0.020608106232" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/left_shank.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/left_shank.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_wheel_link">
+    <inertial>
+      <origin
+        xyz="-0.000000000028 0.004360565826 -0.000000000072"
+        rpy="0 0 0" />
+      <mass
+        value="1.220899546262" />
+      <inertia
+        ixx="0.004075571519"
+        ixy="0.0"
+        ixz="0.000000000001"
+        iyy="0.007732655813"
+        iyz="-0.000000000003"
+        izz="0.004075571510" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/left_wheel.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/left_wheel.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_foot_link">
+    <inertial>
+      <origin
+        xyz="-0.000000000581 -0.000391143155 0.049353651326"
+        rpy="0 0 0" />
+      <mass
+        value="0.456315480858" />
+      <inertia
+        ixx="0.000462372820"
+        ixy="0.000000000080"
+        ixz="0.000000000038"
+        iyy="0.001071994966"
+        iyz="-0.000010681655"
+        izz="0.001325988642" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/left_foot.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000"/>
+      <geometry>
+        <mesh filename="meshes/left_foot.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_hip_joint" type="revolute">
+    <parent link="base_link"/>
+    <child link="right_hip_link"/>
+    <origin xyz="-0.077000 -0.080000 -0.115700" rpy="0.000000 -0.000000 0.000000"/>
+    <axis xyz="-1.000000 0.000000 0.000000"/>
+    <limit lower="-1.570796" upper="1.570796" effort="120.000000" velocity="20.000000"/>
+  </joint>
+  <joint name="left_hip_joint" type="revolute">
+    <parent link="base_link"/>
+    <child link="left_hip_link"/>
+    <origin xyz="-0.077000 0.080000 -0.115700" rpy="0.000000 -0.000000 0.000000"/>
+    <axis xyz="-1.000000 0.000000 0.000000"/>
+    <limit lower="-1.570796" upper="1.570796" effort="120.000000" velocity="20.000000"/>
+  </joint>
+  <joint name="right_thigh_joint" type="revolute">
+    <parent link="right_hip_link"/>
+    <child link="right_thigh_link"/>
+    <origin xyz="0.000000 -0.072000 0.000000" rpy="0.000000 -0.000000 0.000000"/>
+    <axis xyz="0.000000 -1.000000 0.000000"/>
+    <limit lower="-1.570796" upper="1.570796" effort="120.000000" velocity="20.000000"/>
+  </joint>
+  <joint name="left_thigh_joint" type="revolute">
+    <parent link="left_hip_link"/>
+    <child link="left_thigh_link"/>
+    <origin xyz="0.000000 0.072000 0.000000" rpy="0.000000 -0.000000 0.000000"/>
+    <axis xyz="0.000000 1.000000 0.000000"/>
+    <limit lower="-1.570796" upper="1.570796" effort="120.000000" velocity="20.000000"/>
+  </joint>
+  <joint name="right_shank_joint" type="revolute">
+    <parent link="right_thigh_link"/>
+    <child link="right_shank_link"/>
+    <origin xyz="0.000000 -0.045000 -0.260000" rpy="0.000000 -0.000000 0.000000"/>
+    <axis xyz="0.000000 -1.000000 0.000000"/>
+    <limit lower="-3.141593" upper="3.141593" effort="120.000000" velocity="20.000000"/>
+  </joint>
+  <joint name="left_shank_joint" type="revolute">
+    <parent link="left_thigh_link"/>
+    <child link="left_shank_link"/>
+    <origin xyz="0.000000 0.045000 -0.260000" rpy="0.000000 -0.000000 0.000000"/>
+    <axis xyz="0.000000 1.000000 0.000000"/>
+    <limit lower="-3.141593" upper="3.141593" effort="120.000000" velocity="20.000000"/>
+  </joint>
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="right_shank_link"/>
+    <child link="right_wheel_link"/>
+    <origin xyz="-0.183847763109 -0.061000 -0.183847763109" rpy="0.000000 -0.000000 0.000000"/>
+    <axis xyz="0.000000 -1.000000 0.000000"/>
+    <limit effort="40.000000" velocity="33.000000"/>
+  </joint>
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="left_shank_link"/>
+    <child link="left_wheel_link"/>
+    <origin xyz="-0.183847763109 0.061000 -0.183847763109" rpy="0.000000 -0.000000 0.000000"/>
+    <axis xyz="0.000000 1.000000 0.000000"/>
+    <limit effort="40.000000" velocity="33.000000"/>
+  </joint>
+  <joint name="right_foot_joint" type="revolute">
+    <parent link="right_shank_link"/>
+    <child link="right_foot_link"/>
+    <origin xyz="0.000000 -0.013000 0.307000" rpy="0.000000 -0.000000 0.000000"/>
+    <axis xyz="0.000000 -1.000000 0.000000"/>
+    <limit lower="-1.919862" upper="1.919862" effort="27.000000" velocity="10.000000"/>
+  </joint>
+  <joint name="left_foot_joint" type="revolute">
+    <parent link="left_shank_link"/>
+    <child link="left_foot_link"/>
+    <origin xyz="0.000000 0.013000 0.307000" rpy="0.000000 -0.000000 0.000000"/>
+    <axis xyz="0.000000 1.000000 0.000000"/>
+    <limit lower="-1.919862" upper="1.919862" effort="27.000000" velocity="10.000000"/>
+  </joint>
+</robot>

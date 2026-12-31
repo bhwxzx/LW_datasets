@@ -1,0 +1,123 @@
+{
+ "passed": true,
+ "commands": 153,
+ "amp_frames": 109353,
+ "dense_frames": 437753,
+ "max_all28_abs_error": 0.0,
+ "amp_tracking": {
+  "table": "amp_tracking_by_command.csv",
+  "source": "motion_amp_expert/motion_*.txt",
+  "source_field": "Frames",
+  "frame_columns": {
+   "vx": 0,
+   "vy": 1,
+   "wz": 5
+  },
+  "cruise_interval": "[CruiseStart, BrakeStart)",
+  "window_frames": 10,
+  "window_stride_frames": 1,
+  "window_percentiles": "linear quantiles of within-phase window means",
+  "commands": 153,
+  "cruise_commands": 152,
+  "stand_commands": 1,
+  "cruise_frames": 41280,
+  "cruise_windows": 39912,
+  "stand_frames": 41,
+  "stand_windows": 32,
+  "strict_frame_tracking": {
+   "commands_measured": 153,
+   "comparison": "absolute error < threshold",
+   "vx": {
+    "threshold_mps": 0.01,
+    "commands_at_or_above_threshold": 0,
+    "max_abs_error_mps": 0.008963713867039313,
+    "command_at_max": [
+     -0.8,
+     0.0,
+     -0.15
+    ]
+   },
+   "wz": {
+    "threshold_rad_s": 0.01,
+    "commands_at_or_above_threshold": 0,
+    "max_abs_error_rad_s": 0.008188714255886576,
+    "command_at_max": [
+     -0.2,
+     0.0,
+     0.35
+    ]
+   },
+   "commands_failing_either_axis": 0,
+   "passed": true
+  },
+  "cruise_frame_mean": {
+   "commands_measured": 152,
+   "vx": {
+    "abs_error_threshold_mps": 0.01,
+    "commands_above_threshold": 0,
+    "max_abs_error_mps": 0.008963713867039313,
+    "command_at_max": [
+     -0.8,
+     0.0,
+     -0.15
+    ]
+   },
+   "wz": {
+    "abs_error_threshold_rad_s": 0.01,
+    "commands_above_threshold": 0,
+    "max_abs_error_rad_s": 0.008188714255886576,
+    "command_at_max": [
+     -0.2,
+     0.0,
+     0.35
+    ]
+   },
+   "commands_above_either_threshold": 0,
+   "all_measured_commands_within_thresholds": true
+  },
+  "cruise_window10_mean": {
+   "commands_measured": 152,
+   "vx": {
+    "abs_error_threshold_mps": 0.01,
+    "commands_above_threshold": 4,
+    "max_abs_error_mps": 0.01073210769682409,
+    "command_at_max": [
+     -0.8,
+     0.0,
+     0.25
+    ]
+   },
+   "wz": {
+    "abs_error_threshold_rad_s": 0.01,
+    "commands_above_threshold": 0,
+    "max_abs_error_rad_s": 0.007698025483659554,
+    "command_at_max": [
+     -0.2,
+     0.0,
+     0.35
+    ]
+   },
+   "commands_above_either_threshold": 4,
+   "all_measured_commands_within_thresholds": false
+  },
+  "table_sha256": "f606f3b9b7811f46d34a469558e752b50e1181f06b6bf96ab8b87f7f0b9f52b3"
+ },
+ "solver_urdf_sha256": "dad53bff79d60266bf64b5fee9982cd6cfa79010178838fc0b99ac6bfca69634",
+ "source_urdf_sha256": "b1b4b45a5825c2732410ced7e5a284075c97ef867fcd40f0edd41ff7b754d09c",
+ "max_bias_50": [
+  0.008963713867039425,
+  0.008188714255886576
+ ],
+ "max_bias_200": [
+  0.00866205279828125,
+  0.007821846345065275
+ ],
+ "source_counts": {
+  "new_solve": 134,
+  "preserved_003": 1,
+  "selected_004_pilot": 18
+ },
+ "reference_kinematics": true,
+ "pd_tracking": false,
+ "policy_training": false
+}

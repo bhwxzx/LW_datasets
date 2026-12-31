@@ -1,0 +1,72 @@
+{
+  "base_height_cost": 20000.0,
+  "base_height_tolerance": 0.02,
+  "configured_swing_height": 0.125,
+  "contact_names": [
+    "left_toe_link",
+    "right_toe_link",
+    "left_heel_link",
+    "right_heel_link"
+  ],
+  "crouch_speed": 0.8,
+  "cruise_swing_tolerance": 0.005,
+  "frame_dt": 0.02,
+  "friction": 0.7,
+  "full_height_speed": 0.35,
+  "joint_names": [
+    "left_hip_joint",
+    "left_thigh_joint",
+    "left_shank_joint",
+    "left_foot_joint",
+    "right_hip_joint",
+    "right_thigh_joint",
+    "right_shank_joint",
+    "right_foot_joint"
+  ],
+  "lateral_shift": 0.04,
+  "max_base_height_drop": 0.035,
+  "minimum_stance_width": 0.38,
+  "minimum_swing_height": 0.05,
+  "modes": [
+    2,
+    1
+  ],
+  "mpc_dt": 0.005,
+  "nominal_joints": [
+    0.0,
+    0.4363,
+    2.234,
+    0.4712,
+    0.0,
+    -0.4363,
+    -2.234,
+    -0.4712
+  ],
+  "q_initial": [
+    0.0,
+    0.0,
+    0.65,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.4363,
+    2.234,
+    0.4712,
+    0.0,
+    -0.4363,
+    -2.234,
+    -0.4712
+  ],
+  "sample_dt": 0.005,
+  "shooting_dt": 0.01,
+  "stance_width": 0.42,
+  "stance_width_cost": 40000.0,
+  "swing_height": 0.1,
+  "switching_times": [
+    0.0,
+    0.4,
+    0.8
+  ],
+  "transition_swing_height": 0.055
+}
